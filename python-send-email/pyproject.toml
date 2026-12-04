@@ -1,0 +1,20 @@
+[project]
+name = "python-send-email"
+version = "0.1.0"
+description = "Source files supporting 'Sending Emails With Python' tutorial on Real Python"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosmtpd==1.4.6",
+    "proton-mail-bridge-client==1.0.1",
+    "ruff>=0.15.9",
+    "sendgrid==6.12.5",
+    "yagmail[all]==0.16.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.3.1",
+    "flake8>=7.3.0",
+    "rope>=1.14.0",
+]

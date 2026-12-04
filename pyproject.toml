@@ -1,0 +1,24 @@
+[tool.ruff]
+target-version = "py314"
+line-length = 79
+exclude = [
+    ".devcontainers",
+    ".github",
+    "migrations",
+    "how-to-indent-in-python/sample_code.py",
+    "agents-md/run1_main.py",
+    "python315-frozendict/",
+    "python315-lazy-imports",
+    "python315-new-features",
+    "hashtable",
+    "ai-benchmark",
+    "python-debugging-pdb"
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "RUF100"]
+ignore = ["E501", "I"]
+
+[tool.ruff.lint.isort]
+force-sort-within-sections = true
+
